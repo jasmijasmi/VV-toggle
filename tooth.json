@@ -8,7 +8,8 @@
                  "description":  "Press Y to toggle Vibrant Visuals with LeviLamina Client 26.60.0.",
                  "tags":  [
                               "platform:levilamina",
-                              "type:mod"
+                              "type:mod",
+                              "utility"
                           ]
              },
     "variants":  [
